@@ -27,7 +27,7 @@
 /* Photo + caption box share one frame */
 .hero-side {
   overflow: hidden;
-  background: var(--tint);
+  background: var(--raised);
 }
 
 /* Easter egg: clicking the card cycles through more photos.

@@ -64,7 +64,7 @@
   padding: 7px 14px;
   border: 2px solid var(--accent-dark);
   border-radius: 10px;
-  background: var(--tint);
+  background: var(--raised);
   color: var(--text);
   font-size: 0.95rem;
   font-weight: 500;
@@ -76,7 +76,7 @@
 
 .project-jump a:hover {
   color: var(--text);
-  background: #fff;
+  background: var(--raised-hover);
   transform: translate(-2px, -2px);
   box-shadow: 5px 5px 0 var(--accent-dark);
 }
