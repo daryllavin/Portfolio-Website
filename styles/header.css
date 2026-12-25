@@ -45,6 +45,7 @@
 .nav {
   display: flex;
   gap: 28px;
+  margin-left: auto;
 }
 
 .nav a {
@@ -78,8 +79,48 @@
   transition: transform 0.25s cubic-bezier(0.65, 0, 0.35, 1);
 }
 
+/* Sun or moon button. Hidden without JavaScript, since it couldn't work. */
+.theme-toggle {
+  display: none;
+  flex-shrink: 0;
+  margin-right: -9px; /* line the icon, not its padding, up with the edge */
+  padding: 9px;
+  border: 0;
+  border-radius: 10px;
+  background: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+[data-theme] .theme-toggle {
+  display: block;
+}
+
+.theme-toggle:hover {
+  color: var(--text);
+}
+
+.theme-toggle svg {
+  display: block;
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Show the icon for the theme the button switches to */
+[data-theme="light"] .icon-sun,
+[data-theme="dark"] .icon-moon {
+  display: none;
+}
+
 @media (max-width: 520px) {
   .header-inner {
+    gap: 10px;
     padding: 0 18px;
   }
 

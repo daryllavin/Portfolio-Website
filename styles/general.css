@@ -1,4 +1,6 @@
+/* Colors for both themes. scripts/theme.js sets data-theme on <html>. */
 :root {
+  color-scheme: light;
   --bg: rgb(220, 212, 235);
   --tint: rgb(235, 230, 245);
   --text: #111111;
@@ -6,13 +8,36 @@
   --text-subtle: #555555;
   --rule: rgba(17, 17, 17, 0.14);
   --accent: rgb(127, 92, 152);
-  --accent-dark: rgb(94, 64, 116);
+  --accent-dark: rgb(94, 64, 116); /* borders and raised edges */
+  --accent-text: rgb(94, 64, 116);
+  --link: rgb(100, 58, 136); /* a more saturated take on --accent-text */
+  --raised-hover: #fff;
 
   --display: "Bigshot One", Georgia, serif;
   --sans: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --max-width: 1040px;
   --header-height: 84px;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #17131d;
+  --tint: #241f2c;
+  --text: #f3f0f7;
+  --text-muted: #cfc8da;
+  --text-subtle: #aca3bb;
+  --rule: rgba(255, 255, 255, 0.12);
+  --accent: #a27dbd;
+  --accent-dark: #7d5a98;
+  --accent-text: #c9aee0;
+  --link: #c9aee0;
+  --raised-hover: #352d41;
+}
+
+/* Solid black icons turn white so they show up on dark purple */
+[data-theme="dark"] .ink-icon {
+  filter: invert(1);
 }
 
 *,
@@ -54,7 +79,7 @@ iframe {
 }
 
 a {
-  color: var(--accent-dark);
+  color: var(--accent-text);
   text-decoration: none;
 }
 
@@ -64,7 +89,7 @@ a:hover {
 
 /* Inline links in body copy: a touch heavier than the surrounding text */
 main p a {
-  color: rgb(100, 58, 136); /* a more saturated take on --accent-dark */
+  color: var(--link);
   font-weight: 500;
 }
 
@@ -173,7 +198,7 @@ p:last-child {
 
 .btn:hover {
   color: var(--text);
-  background: #fff;
+  background: var(--raised-hover);
   transform: translate(-2px, -2px);
   box-shadow: 5px 5px 0 var(--accent-dark);
 }
@@ -240,7 +265,7 @@ p:last-child {
 }
 
 .hero-socials a:hover {
-  background: #fff;
+  background: var(--raised-hover);
   transform: translate(-2px, -2px);
   box-shadow: 5px 5px 0 var(--accent-dark);
 }
