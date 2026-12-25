@@ -288,13 +288,15 @@ p:last-child {
 }
 
 /* ---------- Sun or moon button ---------- */
-/* Raised like the buttons, and stays in the corner while the page scrolls.
+/* Raised like the buttons, and stays in the corner while the page scrolls,
+   stopping just above the footer.
    Hidden without JavaScript, since it couldn't work. */
 .theme-toggle {
-  position: fixed;
-  right: 24px;
+  position: sticky;
   bottom: 24px;
   z-index: 90;
+  align-self: flex-end;
+  margin: 0 24px -24px; /* sits partly in the space above the footer */
   display: none;
   padding: 10px;
   border: 2px solid var(--accent-dark);
@@ -360,7 +362,7 @@ p:last-child {
   }
 
   .theme-toggle {
-    right: 18px;
     bottom: 18px;
+    margin: 0 18px -30px;
   }
 }

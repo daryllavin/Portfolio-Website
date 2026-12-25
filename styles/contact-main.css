@@ -104,6 +104,7 @@
   .contact-grid {
     grid-template-columns: 1fr;
     gap: 16px;
+    margin-bottom: 22px; /* keeps the theme button off the last card */
   }
 }
 
