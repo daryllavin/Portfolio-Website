@@ -64,7 +64,7 @@
   padding: 7px 14px;
   border: 2px solid var(--accent-dark);
   border-radius: 10px;
-  background: var(--tint);
+  background: var(--raised);
   color: var(--text);
   font-size: 0.95rem;
   font-weight: 500;

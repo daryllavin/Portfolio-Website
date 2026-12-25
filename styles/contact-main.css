@@ -18,7 +18,7 @@
   padding: 18px 20px;
   border: 2px solid var(--accent-dark);
   border-radius: 12px;
-  background: var(--tint);
+  background: var(--raised);
   box-shadow: 4px 4px 0 var(--accent-dark);
   color: var(--text);
   text-decoration: none;

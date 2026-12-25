@@ -11,6 +11,7 @@
   --accent-dark: rgb(94, 64, 116); /* borders and raised edges */
   --accent-text: rgb(94, 64, 116);
   --link: rgb(100, 58, 136); /* a more saturated take on --accent-text */
+  --raised: rgb(235, 230, 245); /* buttons and cards */
   --raised-hover: #fff;
 
   --display: "Bigshot One", Georgia, serif;
@@ -29,15 +30,21 @@
   --text-subtle: #aca3bb;
   --rule: rgba(255, 255, 255, 0.12);
   --accent: #a27dbd;
-  --accent-dark: #7d5a98;
+  --accent-dark: #9673b0;
   --accent-text: #c9aee0;
   --link: #c9aee0;
-  --raised-hover: #352d41;
+  --raised: #4a3a5c;
+  --raised-hover: #5d4a72;
 }
 
 /* Solid black icons turn white so they show up on dark purple */
 [data-theme="dark"] .ink-icon {
   filter: invert(1);
+}
+
+/* The IEEE blue is too close to the button color otherwise */
+[data-theme="dark"] .btn img[src="/img/icon-ieee.png"] {
+  filter: brightness(1.7);
 }
 
 *,
@@ -185,7 +192,7 @@ p:last-child {
   padding: 10px 18px;
   border: 2px solid var(--accent-dark);
   border-radius: 10px;
-  background: var(--tint);
+  background: var(--raised);
   color: var(--text);
   font-size: 1rem;
   font-weight: 500;
@@ -259,7 +266,7 @@ p:last-child {
   height: 46px;
   border: 2px solid var(--accent-dark);
   border-radius: 10px;
-  background: var(--tint);
+  background: var(--raised);
   box-shadow: 3px 3px 0 var(--accent-dark);
   transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.12s ease;
 }
